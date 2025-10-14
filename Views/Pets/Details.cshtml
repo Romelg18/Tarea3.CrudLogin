@@ -1,0 +1,27 @@
+@model Tarea3.CrudLogin.Data.Pet
+@{
+    ViewData["Title"] = "Detalles";
+}
+<div class="container py-4">
+    <h2>@ViewData["Title"]</h2>
+
+    <div class="card shadow-sm mt-3">
+        <div class="card-body">
+            <dl class="row mb-0">
+                <dt class="col-sm-3">Nombre</dt>
+                <dd class="col-sm-9">@Model.Name</dd>
+
+                <dt class="col-sm-3">Raza</dt>
+                <dd class="col-sm-9">@Model.Breed</dd>
+
+                <dt class="col-sm-3">Edad</dt>
+                <dd class="col-sm-9">@Model.Age</dd>
+            </dl>
+        </div>
+    </div>
+
+    <div class="mt-3 d-flex gap-2">
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Editar</a>
+        <a asp-action="Index" class="btn btn-outline-secondary">Volver</a>
+    </div>
+</div>
